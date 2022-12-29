@@ -1,8 +1,9 @@
 Welcome to the wiki! Here is a list of all relevant documents.
 
 - [Changelog](https://github.com/rikurauhala/0b.is/wiki/Changelog) [to be written]
+- [Code of Conduct](https://github.com/rikurauhala/0b.is/blob/main/CODE_OF_CONDUCT.md)
 - [Contributing](https://github.com/rikurauhala/0b.is/blob/main/CONTRIBUTING.md)
-- [License](https://github.com/rikurauhala/0b.is/blob/main/LICENSE)
+- [License](https://github.com/rikurauhala/0b.is/blob/main/LICENSE.md)
 - [Software Architecture](https://github.com/rikurauhala/0b.is/wiki/Software-Architecture) [to be written]
 - [Software Requirements Specification](https://github.com/rikurauhala/0b.is/wiki/Software-Requirements-Specification)
 - [User Manual](https://github.com/rikurauhala/0b.is/wiki/User-Manual) [to be written]
