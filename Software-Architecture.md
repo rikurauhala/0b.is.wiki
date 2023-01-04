@@ -90,7 +90,8 @@ The project has the following structure. Notice that some of the files and direc
 │   │   │   ├── content               #
 │   │   │   │   ├── binary.md         #
 │   │   │   │   ├── decimal.md        #
-│   │   │   │   └── hexadecimal.md    #
+│   │   │   │   ├── hexadecimal.md    #
+│   │   │   │   └── octal.md          #
 │   │   │   ├── index.ts              #
 │   │   │   └── InfoBox.tsx           #
 │   │   ├── MenuBar                   #
@@ -114,6 +115,7 @@ The project has the following structure. Notice that some of the files and direc
 │   │   ├── convert.ts                #
 │   │   ├── systems.test.ts           #
 │   │   ├── systems.ts                #
+│   │   ├── testInputs.ts             #
 │   │   ├── validate.test.ts          #
 │   │   └── validate.ts               #
 │   ├── App.tsx                       # main component
@@ -131,5 +133,3 @@ The project has the following structure. Notice that some of the files and direc
 ├── SECURITY.md                       #
 └── tsconfig.json                     # TypeScript config
 ```
-
-
