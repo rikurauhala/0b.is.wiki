@@ -1,4 +1,8 @@
-Welcome to the wiki! Here is a list of all relevant documents.
+# 💻 0b.is
+
+Welcome to the wiki!
+
+Here is a list of all relevant documents.
 
 - [Changelog](https://github.com/rikurauhala/0b.is/wiki/Changelog) [to be written]
 - [Code of Conduct](https://github.com/rikurauhala/0b.is/blob/main/CODE_OF_CONDUCT.md)
@@ -7,4 +11,9 @@ Welcome to the wiki! Here is a list of all relevant documents.
 - [Security policy](https://github.com/rikurauhala/0b.is/blob/main/SECURITY.md)
 - [Software Architecture](https://github.com/rikurauhala/0b.is/wiki/Software-Architecture)
 - [Software Requirements Specification](https://github.com/rikurauhala/0b.is/wiki/Software-Requirements-Specification)
-- [User Manual](https://github.com/rikurauhala/0b.is/wiki/User-Manual) [to be written]
+- [User Manual](https://github.com/rikurauhala/0b.is/wiki/User-Manual)
+
+```bash
+# Get a local copy of the documentation by running
+$ git clone git@github.com:rikurauhala/0b.is.wiki.git
+```
