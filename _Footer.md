@@ -1,0 +1,1 @@
+Did you notice a typo or any outdated information? Please [let us know](https://github.com/rikurauhala/0b.is/blob/main/CONTRIBUTING.md#reporting-an-issue)!
