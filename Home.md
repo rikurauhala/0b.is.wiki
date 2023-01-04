@@ -4,7 +4,7 @@ Welcome to the wiki!
 
 Here is a list of all relevant documents.
 
-- [Changelog](https://github.com/rikurauhala/0b.is/wiki/Changelog) [to be written]
+- [Changelog](https://github.com/rikurauhala/0b.is/wiki/Changelog)
 - [Code of Conduct](https://github.com/rikurauhala/0b.is/blob/main/CODE_OF_CONDUCT.md)
 - [Contributing](https://github.com/rikurauhala/0b.is/blob/main/CONTRIBUTING.md)
 - [License](https://github.com/rikurauhala/0b.is/blob/main/LICENSE.md)
