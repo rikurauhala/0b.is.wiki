@@ -21,8 +21,9 @@ Latest version online at [0b.is](https://0b.is).
   - Set the primary color to a darker shade of teal instead of the default blue
 - Updated the default theme selection
   - The dark mode is no longer the default theme, it is only applied based on user preference
-- Made minor adjustments to the UI
+- Made adjustments to the UI
   - The clear and and the copy button tooltips now open to the left side
+  - Footer links are now buttons instead of chips
 - Added *Read more* buttons to info boxes
   - Clicking the button leads to a relevant page on Wikipedia
 
