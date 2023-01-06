@@ -6,6 +6,24 @@ Development was started on 18 December 2022.
 
 Latest version online at [0b.is](https://0b.is).
 
+<!--
+
+## Version 1.1.0
+
+> X January 2023
+
+- Updated the dark theme
+  - Chose teal as the new theme color instead of the default blue
+  - Set the menu bar to use the new teal color
+  - Increased the contrast between info boxes and the background
+  - Chose a lighty lighter shade of red for the error color
+- Updated the light theme
+  - Set the primary color to a darker shade of teal instead of the default blue
+- Made minor adjustments to the UI
+  - The clear and and the copy button tooltips now open to the left side
+
+-->
+
 ## Version 1.0.0
 
 > 4 January 2023
