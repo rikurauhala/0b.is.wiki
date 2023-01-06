@@ -10,7 +10,7 @@ Latest version online at [0b.is](https://0b.is).
 
 ## Version 1.1.0
 
-> X January 2023
+> 7 January 2023
 
 - Updated the dark theme
   - Chose teal as the new theme color instead of the default blue
@@ -24,6 +24,7 @@ Latest version online at [0b.is](https://0b.is).
 - Made adjustments to the UI
   - The clear and and the copy button tooltips now open to the left side
   - Footer links are now buttons instead of chips
+  - Footer is now even more responsive
 - Added *Read more* buttons to info boxes
   - Clicking the button leads to a relevant page on Wikipedia
 
