@@ -19,8 +19,12 @@ Latest version online at [0b.is](https://0b.is).
   - Chose a lighty lighter shade of red for the error color
 - Updated the light theme
   - Set the primary color to a darker shade of teal instead of the default blue
+- Updated the default theme selection
+  - The dark mode is no longer the default theme, it is only applied based on user preference
 - Made minor adjustments to the UI
   - The clear and and the copy button tooltips now open to the left side
+- Added *Read more* buttons to info boxes
+  - Clicking the button leads to a relevant page on Wikipedia
 
 -->
 
