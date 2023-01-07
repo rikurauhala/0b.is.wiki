@@ -24,6 +24,8 @@ As a web application, the app can be accessed via any modern web browser. The us
 
 Simple means that there should be no irrelevant information cluttering the user interface. Fast means the code is optimized (by architectural decisions as well as optimization made by the TypeScript compiler). The results should be displayed without delay. Easy-to-use refers to how intuitive the application user interface is. Can the user know how to use the application without spending too much (or rather, any) time reading a manual.
 
+The user interface is also *responsive*.
+
 ## Functionality
 
 :white_check_mark: = implemented
