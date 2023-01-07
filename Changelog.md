@@ -6,8 +6,6 @@ Development was started on 18 December 2022.
 
 Latest version online at [0b.is](https://0b.is).
 
-<!--
-
 ## Version 1.1.0
 
 > 7 January 2023
@@ -16,7 +14,7 @@ Latest version online at [0b.is](https://0b.is).
   - Chose teal as the new theme color instead of the default blue
   - Set the menu bar to use the new teal color
   - Increased the contrast between info boxes and the background
-  - Chose a lighty lighter shade of red for the error color
+  - Chose a lightly lighter shade of red for the error color
 - Updated the light theme
   - Set the primary color to a darker shade of teal instead of the default blue
 - Updated the default theme selection
@@ -27,8 +25,6 @@ Latest version online at [0b.is](https://0b.is).
   - Footer is now even more responsive
 - Added *Read more* buttons to info boxes
   - Clicking the button leads to a relevant page on Wikipedia
-
--->
 
 ## Version 1.0.0
 
