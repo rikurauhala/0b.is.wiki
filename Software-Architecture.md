@@ -8,6 +8,33 @@ In this document the overall software architecture and implementation are presen
 
 The compiled application is hosted on [GitHub Pages](https://pages.github.com) via the [gh-pages](https://github.com/tschaub/gh-pages) package. A live version can be viewed at https://0b.is. It is possible to download the source code and run the application locally, but the recommended way is to navigate to the production version for the latest version, always available on the internet.
 
+## Functionality
+
+Application logic can be found in the `src/utils` directory.
+
+### Validation
+
+All numbers given as input are validated before they can be converted. Regular expressions are used to validate different number systems. For example, the following function checks hexadecimal number validity.
+
+```typescript
+const validateHexadecimal = (hexadecimal: string): boolean => {
+  const regex = new RegExp('^-?[0-9A-F]+$');
+  return regex.test(hexadecimal.toUpperCase());
+};
+```
+
+The regex matches whole strings with `^` marking the start and `$` marking the end of a string. The minus sign is marked as optional: `-?`. The allowed characters are digits `0` to `9` and letters `A` to `F` (for numbers 10 to 15). One or more of the valid characters are expected: `[0-9A-F]+`.
+
+### Conversion
+
+Number conversion is a more simple process as the same function is used for all conversions. The following function is used for converting numbers from base x to base y.
+
+```typescript
+const convert = (number: string, input: NumeralSystem, output: NumeralSystem): string => {
+  return parseInt(number, input).toString(output).toUpperCase();
+};
+```
+
 ## User Interface
 
 For usage instructions, see the [user manual](https://github.com/rikurauhala/0b.is/wiki/User-Manual). 
