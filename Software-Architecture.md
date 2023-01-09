@@ -95,7 +95,7 @@ All documentation can be found in the [root](https://github.com/rikurauhala/0b.i
 
 Relevant functionality should be documented with JSDoc.
 
-Here is an example from `src/utils/validate.ts`.
+Here is an example from `src/utils/convert.ts`.
 
 ```typescript
 /**
