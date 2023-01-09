@@ -6,6 +6,20 @@ Development was started on 18 December 2022.
 
 Latest version online at [0b.is](https://0b.is).
 
+## Version 1.1.1
+
+> 9 January 2023
+
+- Updated the theme color
+  - From #05121c to #1de9b6
+- Updated the footer button icons
+  - Documentation
+    - From *ArticleIcon* to *DescriptionIcon*
+  - Contributing
+    - From *InfoIcon* to *VolunteerActivismIcon*
+  - Version x.y.z
+    - From *LogoDevIcon* to *InfoIcon*
+
 ## Version 1.1.0
 
 > 7 January 2023
