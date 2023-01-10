@@ -1,6 +1,6 @@
 # Software Architecture
 
-In this document the overall software architecture and implementation are presented. This document can be useful for those wishing to contribute to the source code. For instructions on how to set up a local development environment and contribute to the project, please refer to the [contribution guidelines](https://github.com/rikurauhala/0b.is/blob/main/CONTRIBUTING.md).
+In this document the overall software architecture and implementation are presented. This document can be useful for those wishing to contribute to the source code. For instructions on how to set up a local development environment and contribute to the project, please refer to the [contribution guidelines](https://github.com/rikurauhala/0b.is/blob/main/.github/CONTRIBUTING.md).
 
 ## Overview
 
