@@ -40,6 +40,12 @@ Latest version online at [0b.is](https://0b.is).
   - Version x.y.z
     - From *LogoDevIcon* to *InfoIcon*
 
+### Version 1.1.2
+
+> 10 January 2023
+
+- Fixed a bug that allowed conversions with input and output systems being the same type
+
 ## Version 1.0.0
 
 > 4 January 2023
