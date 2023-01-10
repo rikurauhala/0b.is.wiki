@@ -121,10 +121,14 @@ const convert = (number: string, input: NumeralSystem, output: NumeralSystem): s
 The project has the following structure. Notice that some of the files and directories are [ignored](https://git-scm.com/docs/gitignore) by the version control and will only appear locally after running scripts such as `build`, `test` or `lint`. The structure should stay as logical as possible so if you are to contribute to the source code and make any new functionality, please refer to the structure and find a suitable location for any new files you may create.
 
 ```bash     
-├── .github                             # 
+├── .github                             # GitHub related files and configs
+│   ├── ISSUE_TEMPLATE                  #
 │   ├── workflows                       #
 │   │   └─── main.yml                   # continuous integration config
-│   └── dependabot.yml                  # Dependabot config
+│   ├── CODE_OF_CONDUCT.md              #
+│   ├── CONTRIBUTING.md                 #
+│   ├── dependabot.yml                  # Dependabot config
+│   └── SECURITY.md                     #
 ├── build                               # compiled source code
 │   └── ...                             #
 ├── coverage                            #
@@ -191,12 +195,9 @@ The project has the following structure. Notice that some of the files and direc
 │   └── setupTests.ts                   #
 ├── .eslintrc                           # ESLint config
 ├── .gitignore                          #
-├── CODE_OF_CONDUCT.md                  #
-├── CONTRIBUTING.md                     #
 ├── LICENSE.md                          #
 ├── package-lock.json                   #
 ├── package.json                        # 
 ├── README.md                           #
-├── SECURITY.md                         #
 └── tsconfig.json                       # TypeScript config
 ```
