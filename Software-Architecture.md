@@ -123,8 +123,9 @@ The project has the following structure. Notice that some of the files and direc
 ```bash     
 ├── .github                             # GitHub related files and configs
 │   ├── ISSUE_TEMPLATE                  #
+│   │   └── ...                         #
 │   ├── workflows                       #
-│   │   └─── main.yml                   # continuous integration config
+│   │   └── main.yml                    # continuous integration config
 │   ├── CODE_OF_CONDUCT.md              #
 │   ├── CONTRIBUTING.md                 #
 │   ├── dependabot.yml                  # Dependabot config
