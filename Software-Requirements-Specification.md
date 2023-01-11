@@ -32,7 +32,7 @@ The user interface is also *responsive*.
 
 ### Primary
 
-- The application supports at least the following numeral systems:
+- Support for the following numeral systems:
   - Base-2 (binary) :white_check_mark:
   - Base-8 (octal) :white_check_mark:
   - Base-10 (decimal) :white_check_mark:
@@ -40,6 +40,16 @@ The user interface is also *responsive*.
 
 ### Secondary
 
-Secondary functionality could be implemented at a later date.
+- Dark mode :white_check_mark:
+- Information about numeral systems and their practical usage scenarios :white_check_mark:
+- Support for fractions (Issue [#69](https://github.com/rikurauhala/0b.is/issues/69))
+- Support for query params (Issue [#60](https://github.com/rikurauhala/0b.is/issues/60))
+- Support for more systems:
+  - Base-3
+  - ...
+  - Base-36
+- UI available in different languages (Issue [#70](https://github.com/rikurauhala/0b.is/issues/70))
+  - English :white_check_mark:
+  - Finnish
 
 Do you have an idea for new features? [Tell us](https://github.com/rikurauhala/0b.is/blob/main/CONTRIBUTING.md#suggesting-improvements) about it!
