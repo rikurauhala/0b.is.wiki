@@ -56,4 +56,4 @@ The user interface is *responsive* to reach a wide audience using various device
   - [ ] Swedish
   - [ ] others
 
-Do you have an idea for new features? [Tell us](https://github.com/rikurauhala/0b.is/blob/main/CONTRIBUTING.md#suggesting-improvements) about it!
+Do you have an idea for new features? [Tell us](https://github.com/rikurauhala/0b.is/blob/main/.github/CONTRIBUTING.md#suggesting-improvements) about it!
