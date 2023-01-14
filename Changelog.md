@@ -6,11 +6,9 @@ Development was started on 18 December 2022.
 
 Latest version online at [0b.is](https://0b.is).
 
-<!--
-
 ## Version 1.2.0
 
-> X January 2023
+> 14 January 2023
 
 - Added support for languages
   - Added a button for changing the language
@@ -19,12 +17,12 @@ Latest version online at [0b.is](https://0b.is).
   - Translated the application into Finnish :finland:
 - Updated the system names in mode selection
   - The modes are now referred to as base X with the common name in parenthesis
-    - For example: `Binary` -> `2 (binary)`
+    - For example: `Binary` → `2 (binary)`
   - Updated the helper texts
-    - `From` -> `From base`
-    - `To` -> `To base`
-
--->
+    - `From` → `From base`
+    - `To` → `To base`
+- Made minor adjustments to the UI
+  - The margin of the I/O section is now more consistent
 
 ## Version 1.1.0
 
