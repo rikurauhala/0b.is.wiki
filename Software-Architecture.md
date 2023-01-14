@@ -43,7 +43,9 @@ The application has a web-based user interface, created with React.js and [Mater
 
 ### MenuBar
 
-The MenuBar contains a button for toggling between the light and the dark theme and a button with a link to the user manual.
+The MenuBar contains a button for toggling between the light and the dark theme. By default the theme used is the light theme but the application checks if the user prefers dark mode and in that case sets the mode to dark automatically. The button can be used to toggle between different themes.
+
+The next button with the globe symbol opens a menu for choosing the language of the application. The last button with the question mark opens the user manual hosted on GitHub.
 
 ### Converter
 
