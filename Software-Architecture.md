@@ -121,84 +121,129 @@ const convert = (number: string, input: NumeralSystem, output: NumeralSystem): s
 The project has the following structure. Notice that some of the files and directories are [ignored](https://git-scm.com/docs/gitignore) by the version control and will only appear locally after running scripts such as `build`, `test` or `lint`. The structure should stay as logical as possible so if you are to contribute to the source code and make any new functionality, please refer to the structure and find a suitable location for any new files you may create.
 
 ```bash     
-├── .github                             # GitHub related files and configs
-│   ├── ISSUE_TEMPLATE                  #
-│   │   └── ...                         #
-│   ├── workflows                       #
-│   │   └── main.yml                    # continuous integration config
-│   ├── CODE_OF_CONDUCT.md              #
-│   ├── CONTRIBUTING.md                 #
-│   ├── dependabot.yml                  # Dependabot config
-│   └── SECURITY.md                     #
-├── build                               # compiled source code
-│   └── ...                             #
-├── coverage                            #
-│   ├── ...                             #
-│   └── lcov-report                     #
-│       ├── ...                         #
-│       ├── index.html                  # test coverage report
-│       └── ...                         #
-├── node_modules                        # dependencies
-│   └── ...                             #
-├── public                              # files such as index.html, favicon etc.
-│   └── ...                             #
-├── src                                 # source code
-│   ├── components                      # React components
-│   │   ├── Footer                      #
-│   │   │   ├── Footer.tsx              #
-│   │   │   ├── FooterButton.tsx        #
-│   │   │   └── index.ts                #
-│   │   ├── InfoBox                     #
-│   │   │   ├── content                 #
-│   │   │   │   ├── binary.md           #
-│   │   │   │   ├── decimal.md          #
-│   │   │   │   ├── hexadecimal.md      #
-│   │   │   │   └── octal.md            #
-│   │   │   ├── index.ts                #
-│   │   │   ├── InfoBoxContent.tsx      #
-│   │   │   ├── InfoBox.tsx             #
-│   │   │   └── ReadMoreButton.tsx      #
-│   │   ├── MenuBar                     #
-│   │   │   ├── AppName.tsx             #
-│   │   │   ├── index.ts                #
-│   │   │   ├── LogoPlaceholder.tsx     #
-│   │   │   ├── MenuBar.tsx             #
-│   │   │   ├── ModeToggleButton.tsx    #
-│   │   │   └── UserManualButton.tsx    #
-│   │   ├── NumberInput                 #
-│   │   │   ├── index.ts                #
-│   │   │   ├── InputSystemSelect.tsx   #
-│   │   │   ├── InputTextField.tsx      #
-│   │   │   ├── NumberInput.test.tsx    #
-│   │   │   └── NumberInput.tsx         #
-│   │   └── NumberOutput                #
-│   │       ├── CopyButton.tsx          #
-│   │       ├── index.ts                #
-│   │       ├── NumberOutput.tsx        #
-│   │       ├── OutputSystemSelect.tsx  #
-│   │       └── OutputTextField.tsx     #
-│   ├── themes                          # theme definitions 
-│   │   └── themes.ts                   #
-│   ├── types                           # TypeScript type definitions
-│   │   ├── markdown.d.ts               #
-│   │   └── types.ts                    #
-│   └── utils                           # utility functions, application log
-│   │   ├── convert.test.ts             #
-│   │   ├── convert.ts                  #
-│   │   ├── systems.test.ts             #
-│   │   ├── systems.ts                  #
-│   │   ├── testInputs.ts               #
-│   │   ├── validate.test.ts            #
-│   │   └── validate.ts                 #
-│   ├── App.tsx                         # main component
-│   ├── index.tsx                       # entry point
-│   ├── react-app-env.d.ts              #
-│   └── setupTests.ts                   #
-├── .eslintrc                           # ESLint config
-├── .gitignore                          #
-├── LICENSE.md                          #
-├── package-lock.json                   #
-├── package.json                        # 
-├── README.md                           #
-└── tsconfig.json                       # TypeScript config
+├── .github                                 # GitHub related files and configs
+│   ├── ISSUE_TEMPLATE                      #
+│   │   └── ...                             #
+│   ├── workflows                           #
+│   │   └── main.yml                        # continuous integration config
+│   ├── CODE_OF_CONDUCT.md                  #
+│   ├── CONTRIBUTING.md                     # contribution guidelines
+│   ├── dependabot.yml                      # Dependabot config
+│   └── SECURITY.md                         #
+├── build                                   # compiled source code
+│   └── ...                                 #
+├── coverage                                #
+│   ├── ...                                 #
+│   └── lcov-report                         #
+│       ├── ...                             #
+│       ├── index.html                      # test coverage report
+│       └── ...                             #
+├── node_modules                            # dependencies
+│   └── ...                                 #
+├── public                                  # files such as index.html, favicon etc.
+│   └── ...                                 #
+├── src                                     # source code
+│   ├── components                          # React components
+│   │   ├── Footer                          #
+│   │   │   ├── FooterButton                #
+│   │   │   │   ├── FooterButton.tsx        #
+│   │   │   │   └── index.ts                #
+│   │   │   ├── Footer.tsx                  #
+│   │   │   └── index.ts                    #
+│   │   ├── InfoBox                         #
+│   │   │   ├── content                     # info box content files
+│   │   │   │   ├── 2                       # binary
+│   │   │   │   │   ├── ...                 # other languages
+│   │   │   │   │   ├── en.md               # original English text
+│   │   │   │   │   └── ...                 # other languages
+│   │   │   │   ├── 8                       # octal
+│   │   │   │   │   ├── ...                 #
+│   │   │   │   │   ├── en.md               #
+│   │   │   │   │   └── ...                 #
+│   │   │   │   ├── 10                      # decimal
+│   │   │   │   │   ├── ...                 #
+│   │   │   │   │   ├── en.md               #
+│   │   │   │   │   └── ...                 #
+│   │   │   │   └── 16                      # hexadecimal
+│   │   │   │       ├── ...                 #
+│   │   │   │       ├── en.md               #
+│   │   │   │       └── ...                 #
+│   │   │   ├── InfoBoxContent              #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── InfoBoxContent.tsx      #
+│   │   │   ├── ReadMoreButton              #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── ReadMoreButton.tsx      #
+│   │   │   ├── index.ts                    #
+│   │   │   └── InfoBox.tsx                 #
+│   │   ├── MenuBar                         #
+│   │   │   ├── AppName                     #
+│   │   │   │   ├── AppName.tsx             #
+│   │   │   │   └── index.ts                #
+│   │   │   ├── LanguageButton              #
+│   │   │   │   ├── LanguageOption          #
+│   │   │   │   │   ├── index.ts            #
+│   │   │   │   │   └── LanguageOption.tsx  #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── LanguageButton.tsx      #
+│   │   │   ├── LogoPlaceholder             #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── LogoPlaceholder.tsx     #
+│   │   │   ├── ModeToggleButton            #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── ModeToggleButton.tsx    #
+│   │   │   ├── UserManualButton            #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── UserManualButton.tsx    #
+│   │   │   ├── index.ts                    #
+│   │   │   └── MenuBar.tsx                 #
+│   │   ├── NumberInput                     #
+│   │   │   ├── InputSystemSelect           #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── InputSystemSelect.tsx   #
+│   │   │   ├── InputTextField              #
+│   │   │   │   ├── index.ts                #
+│   │   │   │   └── InputTextField.tsx      #
+│   │   │   ├── index.ts                    #
+│   │   │   ├── NumberInput.test.tsx        #
+│   │   │   └── NumberInput.tsx             #
+│   │   └── NumberOutput                    #
+│   │       ├── OutputSystemSelect          #
+│   │       │   ├── index.ts                #
+│   │       │   └── OutputSystemSelect.tsx  #
+│   │       ├── OutputTextField             #
+│   │       │   ├── CopyButton              #
+│   │       │   │   ├── CopyButton.tsx      #
+│   │       │   │   └── index.ts            #
+│   │       │   ├── index.ts                #
+│   │       │   └── OutputTextField.tsx     #
+│   │       ├── index.ts                    #
+│   │       └── NumberOutput.tsx            #
+│   ├── languages                           # translations
+│   │   └── index.ts                        #
+│   ├── themes                              # theme definitions 
+│   │   └── index.ts                        #
+│   ├── types                               # TypeScript type definitions
+│   │   ├── index.ts                        #
+│   │   └── markdown.d.ts                   #
+│   └── utils                               # utility functions, application log
+│   │   ├── convert.test.ts                 #
+│   │   ├── convert.ts                      #
+│   │   ├── systems.test.ts                 #
+│   │   ├── systems.ts                      #
+│   │   ├── testInputs.ts                   #
+│   │   ├── validate.test.ts                #
+│   │   └── validate.ts                     #
+│   ├── App.tsx                             # main component
+│   ├── index.tsx                           # entry point
+│   ├── meta.tsx                            # dynamically changing the page title
+│   ├── react-app-env.d.ts                  #
+│   └── setupTests.ts                       #
+├── .eslintrc                               # ESLint config
+├── .gitignore                              #
+├── LICENSE.md                              #
+├── package-lock.json                       #
+├── package.json                            # 
+├── README.md                               #
+└── tsconfig.json                           # TypeScript config
 ```
