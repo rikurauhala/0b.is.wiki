@@ -15,3 +15,7 @@ Below the converter can be found two info boxes that describe the numbers in mor
 ## Changing the theme
 
 By default the application uses the dark theme. It is also possible to choose a light theme, if that's what you prefer. Click or tap the sun symbol in the top right corner of the menu bar, left of the question mark button.
+
+## Changing the language
+
+To change the language of the user interface, click / tap the globe symbol in the top right corner. A menu will open containing a list of all available languages.
