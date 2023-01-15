@@ -30,6 +30,12 @@ Latest version online at [0b.is](https://0b.is).
 
 - Translated the application into Korean :kr:
 
+## Version 1.2.2
+
+> 15 January 2023
+
+- Created a custom 404 page
+
 ## Version 1.1.0
 
 > 7 January 2023
