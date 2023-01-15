@@ -52,7 +52,7 @@ The user interface is *responsive* to reach a wide audience using various device
   - [x] English
   - [x] Finnish
   - [ ] Italian (Issue [#76](https://github.com/rikurauhala/0b.is/issues/76))
-  - [ ] Korean (Issue [#78](https://github.com/rikurauhala/0b.is/issues/78))
+  - [x] Korean
   - [ ] Swedish
   - [ ] others
 
