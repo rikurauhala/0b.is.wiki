@@ -24,6 +24,12 @@ Latest version online at [0b.is](https://0b.is).
 - Made minor adjustments to the UI
   - The margin of the I/O section is now more consistent
 
+## Version 1.2.1
+
+> 15 January 2023
+
+- Translated the application into Korean :kr:
+
 ## Version 1.1.0
 
 > 7 January 2023
