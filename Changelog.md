@@ -36,6 +36,13 @@ Latest version online at [0b.is](https://0b.is).
 
 - Created a custom 404 page
 
+### Version 1.2.3
+
+> 16 January 2023
+
+- Fixed a broken link in the footer
+  - The "Contribute" button was pointing to the old location of CONTRIBUTING.md
+
 ## Version 1.1.0
 
 > 7 January 2023
