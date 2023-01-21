@@ -51,7 +51,7 @@ The user interface is *responsive* to reach a wide audience using various device
 - [x] User interface available in different languages
   - [x] English
   - [x] Finnish
-  - [ ] Italian (Issue [#76](https://github.com/rikurauhala/0b.is/issues/76))
+  - [x] Italian
   - [x] Korean
   - [ ] Swedish
   - [ ] others
