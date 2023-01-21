@@ -43,6 +43,12 @@ Latest version online at [0b.is](https://0b.is).
 - Fixed a broken link in the footer
   - The "Contribute" button was pointing to the old location of CONTRIBUTING.md
 
+### Version 1.2.4
+
+> 21 January 2023
+
+- Translated the application into Italian :it:
+
 ## Version 1.1.0
 
 > 7 January 2023
