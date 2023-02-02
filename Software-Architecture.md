@@ -222,7 +222,9 @@ The project has the following structure. Notice that some of the files and direc
 │   │       ├── index.ts                    #
 │   │       └── NumberOutput.tsx            #
 │   ├── languages                           # translations
-│   │   └── index.ts                        #
+│   │   ├── index.ts                        #
+│   │   ├── links.json                      #
+│   │   └── translations.json               #
 │   ├── themes                              # theme definitions 
 │   │   └── index.ts                        #
 │   ├── types                               # TypeScript type definitions
