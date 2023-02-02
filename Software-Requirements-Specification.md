@@ -53,7 +53,7 @@ The user interface is *responsive* to reach a wide audience using various device
   - [x] Finnish
   - [x] Italian
   - [x] Korean
-  - [ ] Swedish
+  - [ ] Swedish (Issue [#102](https://github.com/rikurauhala/0b.is/issues/102))
   - [ ] others
 
 Do you have an idea for new features? [Tell us](https://github.com/rikurauhala/0b.is/blob/main/.github/CONTRIBUTING.md#suggesting-improvements) about it!
