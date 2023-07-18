@@ -1,6 +1,6 @@
 # User Manual
 
-To start using the application, go to [0b.is](https://0b.is) or [run it locally](https://github.com/rikurauhala/0b.is/blob/main/CONTRIBUTING.md#set-up-the-application-locally).
+To start using the application, go to [0b.is](https://0b.is) or [run it locally](https://github.com/rikurauhala/0b.is/blob/main/.github/CONTRIBUTING.md#set-up-the-application-locally).
 
 ## Converting numbers
 
